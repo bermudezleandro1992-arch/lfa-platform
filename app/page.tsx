@@ -15,7 +15,6 @@ const MODOS_BASE = [
   { icon: '⚔️', title: 'ARENA 1VS1',  key: 'arena',  color: '#00ff88' },
   { icon: '📅', title: 'LIGA 1VS1',   key: 'liga',   color: '#ffd700' },
   { icon: '🤝', title: 'CO-OP 2VS2',  key: 'coop',   color: '#009ee3', pronto: true },
-  { icon: '🏛️', title: 'LIGA LFA', sub: 'Clubes FC 26', key: 'clubes', color: '#a371f7', pronto: true },
 ];
 
 export default function HomePage() {
@@ -39,7 +38,6 @@ export default function HomePage() {
     { ...MODOS_BASE[0], desc: t.home_arena_desc },
     { ...MODOS_BASE[1], desc: t.home_liga_desc },
     { ...MODOS_BASE[2], desc: t.home_coop_desc },
-    { ...MODOS_BASE[3], desc: t.home_clubes_desc },
   ];
 
   const PASOS = [
@@ -397,6 +395,42 @@ export default function HomePage() {
                 <div style={{ color: '#8b949e', fontSize: '0.75rem', lineHeight: 1.5 }}>{m.desc}</div>
               </div>
             ))}
+          </div>
+        </section>
+
+        {/* ══════════════════════════════════════════════
+            COMUNIDAD
+        ══════════════════════════════════════════════ */}
+        <section style={{ padding: 'clamp(40px,8vw,80px) 20px', maxWidth: 900, margin: '0 auto', textAlign: 'center' }}>
+          <div style={{
+            background: 'linear-gradient(135deg, rgba(0,255,136,0.05), rgba(163,113,247,0.05))',
+            border: '1px solid rgba(0,255,136,0.15)',
+            borderRadius: 20,
+            padding: 'clamp(28px,5vw,52px) clamp(20px,4vw,48px)',
+            position: 'relative',
+            overflow: 'hidden',
+          }}>
+            <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(ellipse 60% 50% at 50% 50%, rgba(0,255,136,0.04), transparent)', pointerEvents: 'none' }} />
+            <div style={{ fontFamily: "'Orbitron',sans-serif", fontSize: 'clamp(1rem,3vw,1.4rem)', fontWeight: 900, color: 'white', marginBottom: 14, letterSpacing: 2 }}>
+              SUMA TU COMUNIDAD
+            </div>
+            <p style={{ color: '#cdd9e5', fontSize: 'clamp(0.85rem,2vw,1rem)', lineHeight: 1.7, maxWidth: 520, margin: '0 auto 28px', fontFamily: "'Orbitron',sans-serif" }}>
+              Crea tus propios torneos y competí con tu comunidad dentro de la plataforma LFA.
+            </p>
+            <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 8, background: 'rgba(0,255,136,0.08)', border: '1px solid rgba(0,255,136,0.25)', borderRadius: 30, padding: '8px 18px' }}>
+                <span style={{ fontSize: '1rem' }}>🛡️</span>
+                <span style={{ fontFamily: "'Orbitron',sans-serif", fontSize: '0.72rem', fontWeight: 900, color: '#00ff88', letterSpacing: 2 }}>SISTEMA FAIR PLAY</span>
+              </div>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 8, background: 'rgba(163,113,247,0.08)', border: '1px solid rgba(163,113,247,0.25)', borderRadius: 30, padding: '8px 18px' }}>
+                <span style={{ fontSize: '1rem' }}>🏆</span>
+                <span style={{ fontFamily: "'Orbitron',sans-serif", fontSize: '0.72rem', fontWeight: 900, color: '#a371f7', letterSpacing: 2 }}>TORNEOS PROPIOS</span>
+              </div>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 8, background: 'rgba(255,215,0,0.08)', border: '1px solid rgba(255,215,0,0.25)', borderRadius: 30, padding: '8px 18px' }}>
+                <span style={{ fontSize: '1rem' }}>👥</span>
+                <span style={{ fontFamily: "'Orbitron',sans-serif", fontSize: '0.72rem', fontWeight: 900, color: '#ffd700', letterSpacing: 2 }}>COMUNIDAD</span>
+              </div>
+            </div>
           </div>
         </section>
 
